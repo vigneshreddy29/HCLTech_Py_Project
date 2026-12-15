@@ -1,0 +1,15 @@
+date,type,category,amount,description
+2026-10-01,income,pocket money,8000,October pocket money
+2026-10-03,expense,food,1200,Mess and snacks
+2026-10-08,expense,travel,600,Bus pass
+2026-10-15,expense,books,850,Aptitude book
+2026-10-22,expense,bills,399,Mobile recharge
+2026-11-01,income,pocket money,8000,November pocket money
+2026-11-04,expense,food,1500,Mess and snacks
+2026-11-09,expense,travel,600,Bus pass
+2026-11-14,expense,shopping,2200,Clothes
+2026-11-25,expense,bills,399,Mobile recharge
+2026-12-01,income,pocket money,8000,December pocket money
+2026-12-02,expense,food,1300,Mess and snacks
+2026-12-05,expense,travel,700,Bus pass
+2026-12-10,expense,books,500,Notebooks

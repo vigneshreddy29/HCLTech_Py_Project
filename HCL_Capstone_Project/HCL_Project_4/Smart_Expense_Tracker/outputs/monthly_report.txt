@@ -1,0 +1,11 @@
+MONTHLY REPORT - 2026-11
+------------------------------
+Income  :    8000.00
+Expenses:    4699.00
+Balance :    3301.00
+
+Category-wise spending
+shopping     2200.00
+food         1500.00
+travel        600.00
+bills         399.00

@@ -1,0 +1,11 @@
+test_edit_missing_transaction (test_main.TestExpense.test_edit_missing_transaction) ... ok
+test_empty_month (test_main.TestExpense.test_empty_month) ... ok
+test_invalid_date (test_main.TestExpense.test_invalid_date) ... ok
+test_monthly_calculation (test_main.TestExpense.test_monthly_calculation) ... ok
+test_unknown_category (test_main.TestExpense.test_unknown_category) ... ok
+test_zero_or_negative_amount (test_main.TestExpense.test_zero_or_negative_amount) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.007s
+
+OK
